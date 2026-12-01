@@ -134,7 +134,7 @@ jobs:
           fetch-depth: 0
           ref: ${{ needs.prepare.outputs.revision }}
       - uses: actions-rust-lang/setup-rust-toolchain@v2
-      - uses: legra-ai/github-actions/.github/actions/tag-tested-release@730dcab11d448cf4382e39794e36b4e5bdf32597
+      - uses: legra-ai/github-actions/.github/actions/tag-tested-release@1c1fdf8ca6f68ba85705703c59e58231557c76ab
         with:
           version: ${{ needs.prepare.outputs.version }}
           revision: ${{ needs.prepare.outputs.revision }}
